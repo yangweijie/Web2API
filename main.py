@@ -13,7 +13,7 @@ def main():
     parser.add_argument("--host", type=str, default="127.0.0.1", help="Host to bind")
     parser.add_argument("--port", type=int, default=23456, help="Port to bind")
     parser.add_argument("--reload", action="store_true", help="Enable auto-reload")
-    parser.add_argument("--platform", type=str, default="", help="Platform to use (deepseek, minimax)")
+    parser.add_argument("--platform", type=str, default="", help="Platform to use (deepseek, doubao, quanling)")
     args = parser.parse_args()
     
     if args.platform:

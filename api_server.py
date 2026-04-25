@@ -255,6 +255,8 @@ def get_platform_name_from_model(model: str) -> str:
     model_lower = model.lower()
     if model_lower == "local":
         return "deepseek"
+    if "quanling" in model_lower:
+        return "quanling"
     if "doubao" in model_lower:
         return "doubao"
     if "deepseek" in model_lower:
@@ -1369,6 +1371,24 @@ async def list_models():
                 "object": "model",
                 "created": int(datetime.now().timestamp()),
                 "owned_by": "local",
+            },
+            {
+                "id": "deepseek",
+                "object": "model",
+                "created": int(datetime.now().timestamp()),
+                "owned_by": "deepseek",
+            },
+            {
+                "id": "doubao",
+                "object": "model",
+                "created": int(datetime.now().timestamp()),
+                "owned_by": "doubao",
+            },
+            {
+                "id": "quanling",
+                "object": "model",
+                "created": int(datetime.now().timestamp()),
+                "owned_by": "quanling",
             }
         ],
     }

@@ -25,6 +25,7 @@ Web2API 通过 Playwright 浏览器自动化技术，将 DeepSeek、豆包等 We
 | -------- | ------ |
 | DeepSeek | 稳定   |
 | 豆包     | 开发中 |
+| Quanling | 开发中 |
 
 ## 快速开始
 

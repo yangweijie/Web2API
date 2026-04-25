@@ -1,12 +1,14 @@
 from .base import BasePlatform
 from .deepseek import DeepSeekPlatform
 from .doubao import DoubaoPlatform
+from .quanling import QuanlingPlatform
 
-__all__ = ["BasePlatform", "DeepSeekPlatform", "DoubaoPlatform", "get_platform"]
+__all__ = ["BasePlatform", "DeepSeekPlatform", "DoubaoPlatform", "QuanlingPlatform", "get_platform"]
 
 PLATFORMS = {
     "deepseek": DeepSeekPlatform,
     "doubao": DoubaoPlatform,
+    "quanling": QuanlingPlatform,
 }
 
 

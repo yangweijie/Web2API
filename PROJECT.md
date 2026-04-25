@@ -51,6 +51,7 @@ w2a/
 |------|------|------|------|
 | DeepSeek | chat.deepseek.com | 稳定 | 文本、工具调用 |
 | Doubao | doubao.com/chat | 稳定 | 文本、图片输入 |
+| Quanling | pc.quanlingai.com/chat/new | 开发中 | 文本、微信/短信登录 |
 
 ## API端点
 

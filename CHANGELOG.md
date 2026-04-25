@@ -1,5 +1,16 @@
 # 更新日志
 
+## [v0.2.4] - 2026-04-25
+
+### 新增
+- 新增 Quanling 平台支持（`https://pc.quanlingai.com/chat/new`）
+- 支持识别 Quanling 登录页微信/短信登录入口
+- 新增模型标识 `quanling`，可通过 `model` 路由到 Quanling 平台
+
+### 改进
+- 针对 Vue + Naive UI 页面补充输入框与发送按钮选择器，提高元素定位稳定性
+- 更新平台列表文档，补充 Quanling 支持状态
+
 ## [v0.2.3] - 2026-03-12
 
 ### 修复
